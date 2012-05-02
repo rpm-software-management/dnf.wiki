@@ -1,0 +1,1 @@
+* see existing Fedora/RH plugins for an idea of what they're doing.
