@@ -1,3 +1,5 @@
+[[ Known issues ]]
+
 [[ Features considered for dropping ]]
 
 [[ Plugin API ]]
