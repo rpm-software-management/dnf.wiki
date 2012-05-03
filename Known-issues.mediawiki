@@ -1,0 +1,23 @@
+* plain 'dnf update' doesn't work:
+  Traceback (most recent call last):
+    File "/bin/dnf", line 21, in <module>
+      yummain.user_main(sys.argv[1:], exit_code=True)
+    File "/usr/lib/python2.7/site-packages/dnf/yum-cli/yummain.py", line 317, in user_main
+      errcode = main(args)
+    File "/usr/lib/python2.7/site-packages/dnf/yum-cli/yummain.py", line 140, in main
+      result, resultmsgs = base.doCommands()
+    File "/usr/lib/python2.7/site-packages/dnf/yum-cli/cli.py", line 487, in doCommands
+      return self.yum_cli_commands[self.basecmd].doCommand(self, self.basecmd, self.extcmds)
+    File "/usr/lib/python2.7/site-packages/dnf/yum-cli/yumcommands.py", line 405, in doCommand
+      return base.updatePkgs(extcmds, update_to=(basecmd == 'update-to'))
+    File "/usr/lib/python2.7/site-packages/dnf/yum-cli/cli.py", line 866, in updatePkgs
+      self.update()
+    File "/usr/lib/python2.7/site-packages/dnf/yum/__init__.py", line 4218, in update
+      txmbr = self.tsInfo.addObsoleting(obsoleting_pkg, installed_pkg)
+    File "/usr/lib/python2.7/site-packages/dnf/yum/transactioninfo.py", line 514, in addObsoleting
+      txmbr = TransactionMember(po)
+    File "/usr/lib/python2.7/site-packages/dnf/yum/transactioninfo.py", line 759, in __init__
+      val = getattr(self.po, attr)
+    File "/usr/lib/python2.7/site-packages/dnf/yum/sqlitesack.py", line 270, in __getattr__
+      raise KeyError, str(e)
+  KeyError: 'no such column: reponame'
