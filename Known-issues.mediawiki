@@ -1,4 +1,13 @@
-* plain 'dnf update' doesn't work:
+* sometimes 'dnf update' ends with an assertion error
+  [root@dhcp39 ~]# dnf update
+  Setting up Update Process
+ fedora/metalink                                                                                                                |  15 kB     00:00     
+  python: /home/akozumpl/rpmbuild/BUILD/hawkey/src/sack.c:316: hy_sack_load_yum_repo: Assertion `fp_repomd' failed.
+  Aborted
+
+* 'dnf erase xulrunner' exits with error instead of removing firefox and other xulrunner dependants as yum does.
+
+* plain 'dnf update' doesn't work (fixed 0.2.2)
   Traceback (most recent call last):
     File "/bin/dnf", line 21, in <module>
       yummain.user_main(sys.argv[1:], exit_code=True)
