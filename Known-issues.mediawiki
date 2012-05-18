@@ -1,16 +1,16 @@
 * sigsegv with any command in Fedora 16
 ** this is because of mismatched version of libsolv and libdb. Please try with F17.
 
-* sometimes 'dnf update' ends with an assertion error (fixed 0.2.5-2)
+* <del>sometimes 'dnf update' ends with an assertion error</del> (fixed 0.2.5-2)
   [root@dhcp39 ~]# dnf update
   Setting up Update Process
  fedora/metalink                                                                                                                |  15 kB     00:00     
   python: /home/akozumpl/rpmbuild/BUILD/hawkey/src/sack.c:316: hy_sack_load_yum_repo: Assertion `fp_repomd' failed.
   Aborted
 
-* 'dnf erase xulrunner' exits with error instead of removing firefox and other xulrunner dependants as yum does. (fixed 0.2.5-2)
+* <del>'dnf erase xulrunner' exits with error instead of removing firefox and other xulrunner dependants as yum does.</del> (fixed 0.2.5-2)
 
-* plain 'dnf update' doesn't work (fixed 0.2.2)
+* <del>plain 'dnf update' doesn't work</del> (fixed 0.2.2)
   Traceback (most recent call last):
     File "/bin/dnf", line 21, in <module>
       yummain.user_main(sys.argv[1:], exit_code=True)
