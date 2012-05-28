@@ -1,4 +1,10 @@
-* see existing Fedora/RH plugins for an idea of what they're doing.
+== New API ==
+* conduit objects provide all that is needed by plugins and have no visible reference to yumbase object. The plugin callback sets and the conduit methods will define the entire plugin API.
+* plugins implement a subclass of YumPlugin. Simplifies everything:
+** plugins don't need to keep state in their global module variables
+** we don't have to inspect each plugin for set of hooks it supports, just the plugin class.
+** the base class provides default hooks and default attributes.
 
 == Notes ==
+* see existing Fedora/RH plugins for an idea of what they're doing.
 * difference between contents of yumbase.tsInfo pre-resolve and post-resolve (pre-resolve what we want dnf to do, post-resolve what the resolver thinks should happen; packages can of course be added but also dropped (dependencies missing, pkg already installed)
