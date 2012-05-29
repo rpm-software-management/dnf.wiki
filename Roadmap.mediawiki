@@ -1,0 +1,5 @@
+* using /etc/dnf/plugins.d folder for plugins
+* removal:
+** depslov.py
+** sacks
+* new API for plugins
