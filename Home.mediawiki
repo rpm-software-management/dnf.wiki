@@ -3,3 +3,5 @@
 [[ Features considered for dropping ]]
 
 [[ Plugin API ]]
+
+[[ Roadmap ]]
