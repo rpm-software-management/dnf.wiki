@@ -4,6 +4,7 @@
 ** plugins don't need to keep state in their global module variables
 ** we don't have to inspect each plugin for set of hooks it supports, just the plugin class.
 ** the base class provides default hooks and default attributes.
+** smart plugin discovery, e.g. along the lines of [https://gist.github.com/f7bc9b51e7b7d796b025 this]
 
 == Notes ==
 * see existing Fedora/RH plugins for an idea of what they're doing.
