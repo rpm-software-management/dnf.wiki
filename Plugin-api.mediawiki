@@ -6,6 +6,9 @@
 ** the base class provides default hooks and default attributes.
 ** smart plugin discovery, e.g. along the lines of [https://gist.github.com/f7bc9b51e7b7d796b025 this]
 
+=== Hard requirements ===
+* find a way for the plugin to specify which metadata types it is interested in (so 'dnf makecache' knows what to prepare in advance)
+
 == Notes ==
 * see existing Fedora/RH plugins for an idea of what they're doing.
 * difference between contents of yumbase.tsInfo pre-resolve and post-resolve (pre-resolve what we want dnf to do, post-resolve what the resolver thinks should happen; packages can of course be added but also dropped (dependencies missing, pkg already installed)
