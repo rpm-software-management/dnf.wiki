@@ -2,4 +2,4 @@
 * removal:
 ** depslov.py
 ** sacks
-* new [[Plugins API|API for plugins]]
+* new [[Plugin API|API for plugins]]
