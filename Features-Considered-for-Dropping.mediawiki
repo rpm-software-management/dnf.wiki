@@ -4,3 +4,4 @@ Please ask me to add you as a collaborator if you have any input on the features
 
 == yum history ==
 * remove or overhaul
+* Leave it as-is or overhaul. yum history is very useful in locating issues that may present themselves due to a package update. For instance, if networks aren't functioning properly, a yum history would reveal that dhcp was recently updated. A yum downgrade would allow you to go back to the previous version of dhcp, see that it works, and file a bug against the latest dhcp pacakge. 
