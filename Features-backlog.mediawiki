@@ -1,2 +1,2 @@
 == Extensively Used from Yum ==
-# 'yum history', sysadmins value it a lot, see [http://lists.fedoraproject.org/pipermail/devel/2012-June/168933.html fedora-devel thread]
+# 'yum history', sysadmins value it a lot, see the [http://lists.fedoraproject.org/pipermail/devel/2012-June/168933.html fedora-devel thread]
