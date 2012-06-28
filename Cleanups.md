@@ -1,0 +1,1 @@
+* dnf.Package should not need a reference to YumBase. Instead it should be as lightweight as possible.
