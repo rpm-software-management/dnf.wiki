@@ -3,3 +3,8 @@
 
 == package includes/excludes ==
 * currently not supported by DNF
+
+== checking RPMDB consistency ('yum check') ==
+* is this even useful to anyone?
+* not much we can do if the check fails
+* could be a separate tool
