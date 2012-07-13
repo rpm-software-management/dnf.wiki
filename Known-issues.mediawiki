@@ -1,3 +1,7 @@
+* resolver complaining about a missing package you know is installed
+** ttps://bugzilla.redhat.com/show_bug.cgi?id=833511#c5
+** if you encounter this after dnf >= 2.6.12 please rerun the dnf command with <code>-v</code> then open a bugzilla and attach <code>/var/lib/hawkey/hawkey.log</code> there.
+
 * sigsegv with any command in Fedora 16
 ** this is because of mismatched version of libsolv and libdb. Please try with F17.
 
