@@ -9,9 +9,10 @@
 ** some preliminary work on rpm python3 migration done?
 
 == Biggest Pains ==
-* default relative imports ("All import forms not starting with . are interpreted as absolute imports. (PEP 0328)")
-* "/" division
-* print statement
+Those are annoying and can be fixed at any point, basically (2to3 should pick them up too AFAIK):
+* default relative imports ("All import forms not starting with . are interpreted as absolute imports. (PEP 0328)") (think about it when introducing new imports).
+* "/" division (we want to use "//" usually)
+* print statement (use the function instead)
 
 == References ==
 * [http://python3porting.com]
