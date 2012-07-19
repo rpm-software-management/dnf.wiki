@@ -6,3 +6,4 @@
 * Moving to Python 3
 ** should be done before the API hits 1.0
 ** in Fedora needs to be coordinated with Anaconda migration to Python 3
+** many good lofty reasons, practical ones: saner UTF8 support, fixed [https://bugzilla.redhat.com/show_bug.cgi?id=841152 readline problems].
