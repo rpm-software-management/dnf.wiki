@@ -3,3 +3,6 @@
 ** depslov.py
 ** sacks
 * new [[Plugin API|API for plugins]]
+* Moving to Python 3
+** should be done before the API hits 1.0
+** in Fedora needs to be coordinated with Anaconda migration to Python 3
