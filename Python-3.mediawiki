@@ -5,7 +5,8 @@
 * we could adopt a step by step migration though, and keep things compatible with both versions
 * many good lofty reasons, practical ones: saner UTF8 support, fixed [https://bugzilla.redhat.com/show_bug.cgi?id=841152 readline problems].
 * we can always start running nosetests under python3 or via 'python -3'
-* libs below need to migrate too (hawkey, '''urlgrabber''')
+* libs below need to migrate too (hawkey, '''urlgrabber''', '''rpm''')
+** some preliminary work on rpm python3 migration done?
 
 == Biggest Pains ==
 * default relative imports ("All import forms not starting with . are interpreted as absolute imports. (PEP 0328)")
