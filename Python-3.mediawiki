@@ -6,7 +6,7 @@
 ** enforcing this is possible via [http://docs.python.org/library/__future__.html __future__]
 * many good lofty reasons, practical ones: saner UTF8 support, fixed [https://bugzilla.redhat.com/show_bug.cgi?id=841152 readline problems].
 * we can always start running nosetests under python3 or via 'python -3'
-* libs below need to migrate too
+* libs need to migrate too:
 ** hawkey
 *** support 2 and 3 for some time for starters?
 ** '''urlgrabber'''
