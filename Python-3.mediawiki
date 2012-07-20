@@ -25,3 +25,4 @@ Those are annoying and can be fixed at any point, basically (2to3 should pick th
 == References ==
 * [http://python3porting.com]
 * [http://docs.python.org/release/3.0.1/whatsnew/3.0.html]
+* [http://docs.python.org/library/__future__.html]
