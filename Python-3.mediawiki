@@ -1,7 +1,8 @@
 * has to happen sooner or later
 * should be done before the API hits 1.0
 * in Fedora needs to be coordinated with Anaconda migration to Python 3
-** this is the major showstopper now.
+** this is a major showstopper now, Anaconda is big
+** Jul '12: The team has no concrete time plan to move to Python 3 but there seems to be a consensus it has to happen.
 * we could adopt a step by step migration though, and keep things compatible with both versions
 ** enforcing this is possible via [http://docs.python.org/library/__future__.html __future__]
 * we can always start running nosetests under python3 or via 'python -3'
