@@ -3,6 +3,6 @@
 ** <strike>depslov.py</strike>
 ** sacks
 ** yum/pacakges.py
-* new [[Extensions API|API for extensions]] (like Anaconda)
 * new [[Plugin API|API for plugins]]
+* new [[Extensions API|API for extensions]] (like Anaconda)
 * Moving to [[Python 3]]
