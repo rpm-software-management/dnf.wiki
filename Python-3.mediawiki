@@ -32,3 +32,5 @@ Those are annoying and can be fixed at any point, basically (2to3 should pick th
 * [http://python3porting.com]
 * [http://docs.python.org/release/3.0.1/whatsnew/3.0.html]
 * [http://docs.python.org/library/__future__.html]
+* [http://lists.baseurl.org/pipermail/yum-devel/2012-July/009444.html yum-devel thread on porting urlgrabber to python 3], 
+* [http://packages.python.org/six/ Six, python 2 and 3 compatibility library]
