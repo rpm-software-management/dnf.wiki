@@ -1,3 +1,9 @@
+== Bugzilla ==
+
+Please report any issues you encounter to the [https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora Red Hat Bugzilla], under the component 'DNF'.
+
+== Known Issues ==
+
 * 'dnf provides' can act weird when searching <code>/usr/bin/<file></code> or <code>/bin/<file></code> files.
 ** this is because libsolv doesn't handle [http://fedoraproject.org/wiki/Features/UsrMove UsrMove] yet.
 
