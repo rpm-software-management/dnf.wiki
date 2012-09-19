@@ -1,5 +1,7 @@
 == 1.0 ==
 * <del>go through the legacy yum unit tests (in test/*) and see which tests make sense to reuse in dnf.</del>
+* dnf clean
+* dnf search
 * removal:
 ** <strike>depslov.py</strike>
 ** sacks
