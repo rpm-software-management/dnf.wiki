@@ -1,3 +1,4 @@
+== 1.0 ==
 * <del>go through the legacy yum unit tests (in test/*) and see which tests make sense to reuse in dnf.</del>
 * removal:
 ** <strike>depslov.py</strike>
@@ -9,4 +10,6 @@
 * go through all ":hawkey" tags in DNF code, identify those that mark real breakages, decide fix now/fix later/drop feature:
 * the Anaconda DNF extension
 * Fedora .iso with DNF-enabled Anaconda
+
+== 2.0 ==
 * Moving to [[Python 3]]
