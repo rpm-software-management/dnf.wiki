@@ -6,7 +6,9 @@
 ** yum/pacakges.py
 * new [[Plugin API|API for plugins]], note  that the original Yum Plugin API is not in as bad shape as the Extension API
 ** using /etc/dnf/plugins.d folder for plugins
+** Documentation
 * new [[Extensions API|API for extensions]] (like Anaconda)
+** Documentation
 * go through all ":hawkey" tags in DNF code, identify those that mark real breakages, decide fix now/fix later/drop feature:
 * the Anaconda DNF extension
 * Fedora .iso with DNF-enabled Anaconda
