@@ -10,6 +10,7 @@
 * go through all ":hawkey" tags in DNF code, identify those that mark real breakages, decide fix now/fix later/drop feature:
 * the Anaconda DNF extension
 * Fedora .iso with DNF-enabled Anaconda
+* [https://bugzilla.redhat.com/buglist.cgi?list_id=406086&classification=Fedora&query_format=advanced&token=1344583002-fd4cdd826800ca8a7cefbcc7e353759e&bug_status=NEW&bug_status=ASSIGNED&component=dnf&product=Fedora close current bugs]
 
 == 2.0 ==
 * Moving to [[Python 3]]
