@@ -1,8 +1,12 @@
-* using /etc/dnf/plugins.d folder for plugins
+* <del>go through the legacy yum unit tests (in test/*) and see which tests make sense to reuse in dnf.</del>
 * removal:
 ** <strike>depslov.py</strike>
 ** sacks
 ** yum/pacakges.py
-* new [[Plugin API|API for plugins]]
+* new [[Plugin API|API for plugins]], note  that the original Yum Plugin API is not in as bad shape as the Extension API
+** using /etc/dnf/plugins.d folder for plugins
 * new [[Extensions API|API for extensions]] (like Anaconda)
+* go through all ":hawkey" tags in DNF code, identify those that mark real breakages, decide fix now/fix later/drop feature:
+* the Anaconda DNF extension
+* Fedora .iso with DNF-enabled Anaconda
 * Moving to [[Python 3]]
