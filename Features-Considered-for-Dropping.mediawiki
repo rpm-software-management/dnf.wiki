@@ -1,9 +1,6 @@
 == yum shell ==
 * Leave it as-is or overhaul.  yum shell is currently the only way to perform more than one type of action in a single transaction.  For instance, when two packages Provide the same thing, using two transactions to remove one package and install the other will uninstall all of their reverse dependencies, whereas doing both in the same transaction will not.  So before dropping the shell I suggest creating a way to express complex transactions at the command line first.
 
-== package includes/excludes ==
-* currently not supported by DNF
-
 == checking RPMDB consistency ('yum check') ==
 * is this even useful to anyone?
 * not much we can do if the check fails
