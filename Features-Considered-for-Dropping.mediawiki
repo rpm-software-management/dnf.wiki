@@ -5,3 +5,6 @@
 * is this even useful to anyone?
 * not much we can do if the check fails
 * could be a separate tool
+
+== load-transaction ==
+* unsure what is the exact use case: the depsolving as such is usually very cheap (even cheaper with DNF than with Yum) and deterministic with libsolv. Moreover, if the installed packages set changed between the two runs than the transaction either needs to be resolved again or risk inconsistent resulting RPMDB.
