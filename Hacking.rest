@@ -12,3 +12,5 @@ Use the following in commit messages::
     :remove # removal of no longer used parts/files
     :build # new build or version
     :tests # only relevant for running the unit tests
+    RhBug:<number> # red hat bugzilla number this commit fixes
+    Related: RhBug:<number> # related to this red hat bugzilla number, partial fix.
