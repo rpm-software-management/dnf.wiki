@@ -1,2 +1,4 @@
-== Extensively Used from Yum ==
-# 'yum history', sysadmins value it a lot, see the [http://lists.fedoraproject.org/pipermail/devel/2012-June/168933.html fedora-devel thread]
+# 'dnf history undo', see the [http://lists.fedoraproject.org/pipermail/devel/2012-June/168933.html fedora-devel thread]
+
+== In consideration ==
+# cronned makecache: use dbus connection to network manager to determine if we are connected via phone, abort if so. [http://lists.fedoraproject.org/pipermail/devel/2013-March/180414.html Richard Hughes' description of how PK does this]
