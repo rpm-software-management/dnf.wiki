@@ -1,0 +1,12 @@
+Tags
+====
+Use the following in-code::
+    :deprecated # in docstring, the method will be removed
+    :api # in docstring, the method is a part of the public API
+    :todo # this will need attention at some point
+
+Use the following in commit messages:
+    :refactor # refactoring job
+    :remove # removal of no longer used parts/files
+    :build # new build or version
+    :tests # only relevant for running the unit tests
