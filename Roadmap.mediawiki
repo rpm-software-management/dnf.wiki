@@ -4,8 +4,8 @@
 * dnf search
 * removal:
 ** <strike>depslov.py</strike>
-** sacks
-** yum/pacakges.py
+** <strike>sacks</strike>
+** <strike>yum/pacakges.py</strike>
 * new [[Plugin API|API for plugins]], note  that the original Yum Plugin API is not in as bad shape as the Extension API
 ** using /etc/dnf/plugins.d folder for plugins
 ** Documentation
