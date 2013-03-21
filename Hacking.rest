@@ -10,6 +10,7 @@ Use the following in commit messages::
 
     :apichange # changes the public API
     :refactor # refactoring job
+    :move # involves moved files
     :remove # removal of no longer used parts/files
     :build # new build or version
     :tests # only relevant for running the unit tests, doesn't change live code
