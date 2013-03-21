@@ -8,9 +8,11 @@ Use the following in-code::
 
 Use the following in commit messages::
 
+    :apichange # changes the public API
     :refactor # refactoring job
     :remove # removal of no longer used parts/files
     :build # new build or version
-    :tests # only relevant for running the unit tests
+    :tests # only relevant for running the unit tests, doesn't change live code
+    :doc # only relevant for the documentation, doesn't change live code
     RhBug:<number> # red hat bugzilla number this commit fixes
     Related: RhBug:<number> # related to this red hat bugzilla number, partial fix.
