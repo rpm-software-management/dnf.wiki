@@ -12,6 +12,8 @@
 
 [[ Logging ]]
 
+[[ Hacking|Hacking DNF ]]
+
 == Documentation ==
 The DNF documentation is maintained as reStructuredText in the <code>doc/</code> directory of the source tree. You can build it yourself with <code>make doc</code> or read it online: 
 
