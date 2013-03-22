@@ -17,3 +17,8 @@ Use the following in commit messages::
     :doc # only relevant for the documentation, doesn't change live code
     RhBug:<number> # red hat bugzilla number this commit fixes
     Related: RhBug:<number> # related to this red hat bugzilla number, partial fix.
+
+Coding Style
+============
+
+Test classes should be called ``TheThingTest`` where ``TheThing`` is the thing being tested.
