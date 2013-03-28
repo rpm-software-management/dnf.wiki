@@ -8,17 +8,19 @@ Use the following in-code::
 
 Use the following in commit messages::
 
-    :apichange # changes the public API
-    :refactor # refactoring job
-    :move # involves moved files
-    :remove # removal of no longer used parts/files
-    :build # new build or version
-    :tests # only relevant for running the unit tests, doesn't change live code
-    :doc # only relevant for the documentation, doesn't change live code
+    apichange: # changes the public API
+    refactor: # refactoring job
+    move: # involves moved files
+    remove: # removal of no longer used parts/files
+    build: # new build or version
+    tests: # only relevant for running the unit tests, doesn't change live code
+    doc: # only relevant for the documentation, doesn't change live code
     RhBug:<number> # red hat bugzilla number this commit fixes
     Related: RhBug:<number> # related to this red hat bugzilla number, partial fix.
 
 Coding Style
 ============
+
+Adhere to PEP 008 <http://www.python.org/dev/peps/pep-0008/> as much as reasonable.
 
 Test classes should be called ``TheThingTest`` where ``TheThing`` is the thing being tested.
