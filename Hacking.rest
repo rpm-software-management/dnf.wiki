@@ -5,6 +5,8 @@ Use the following in-code::
     :deprecated # in docstring, the method will be removed
     :api # in docstring, the method is a part of the public API
     :todo # this will need attention at some point
+    :dead # dead code (dead branch, handler for an exception that
+    is never raised), will need attention
 
 Use the following in commit messages::
 
