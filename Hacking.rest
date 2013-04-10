@@ -23,7 +23,7 @@ Use the following in commit messages::
 Coding Style
 ============
 
-Adhere to PEP 008 <http://www.python.org/dev/peps/pep-0008/> as much as reasonable.
+Adhere to PEP 008 <http://www.python.org/dev/peps/pep-0008/> and PEP 257 <http://www.python.org/dev/peps/pep-0257/> as much as reasonable.
 
 Test classes should be called ``TheThingTest`` where ``TheThing`` is the thing being tested.
 
