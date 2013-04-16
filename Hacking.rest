@@ -30,3 +30,36 @@ Test classes should be called ``TheThingTest`` where ``TheThing`` is the thing b
 Keep the lines around 80 characters max. Splitting is strongly recommended if the line has 84 or more characters.
 
 Trailing whitespace is forbidden.
+
+Logging
+=======
+
+DNF uses simplified logging model from Yum. There are fewer logging levels,
+those from the standard ``logging`` module and only two custom ones:
+``SUBDEBUG`` and ``SUPERCRITICAL``. Use ``SUBDEBUG`` only for those messages
+that should not appear on the screen (unless ``-d 10`` is
+specified). ``SUPERCRITICAL`` is not to be used, it's meaning is only to define
+the level where the logging Handlers shouldn't let through anything.
+
+By default ``INFO`` messages are printed to the stdout, and so are ``DEBUG``
+messages with ``-v``. ``ERROR`` and ``CRITICAL`` are output to stderr.
+
+Never mark the ``SUBDEBUG`` messages for localisation, they are not meant to be
+shown to the regular user. ``INFO`` and above should be localised. In the future
+it should be possible to introduce a new gettext keyword that creates object
+with both the translation and the original string. This way we could write
+things like::
+
+    log_and_print(logging.INFO, _x("Phony Beatlemania has bitten the dust."))
+
+and have DNF output the translation to the stdout and the original log message
+to the logfiles.
+
+If you realize that the output is something the user should see and it is not
+interesting from the logging perspective, just use ``print()`` (the function,
+not the statement, `see the note below print()'s documentation
+<http://docs.python.org/2/library/functions.html#print>`_). Strings printed in
+this way should always be translated.
+
+The ``base.conf.verbose`` attribute is ``True`` whenever DNF was run in the
+verbose mode and so it is a natural way to decide how much to ``print()``.
