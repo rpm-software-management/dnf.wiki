@@ -10,8 +10,6 @@
 
 [[ Roadmap ]]
 
-[[ Logging ]]
-
 [[ Hacking|Hacking DNF ]]
 
 == Documentation ==
