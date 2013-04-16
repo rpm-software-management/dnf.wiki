@@ -1,0 +1,14 @@
+================
+Features backlog
+================
+
+Already Present in Yum
+======================
+
+#. **dnf history undo**, see the [http://lists.fedoraproject.org/pipermail/devel/2012-June/168933.html fedora-devel thread]
+#. **syslog logging**
+
+In consideration
+================
+
+#. **cronned makecache uses dbus connection to network manager** to determine if we are connected via phone, abort if so. [http://lists.fedoraproject.org/pipermail/devel/2013-March/180414.html Richard Hughes' description of how PK does this]
