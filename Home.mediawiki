@@ -15,8 +15,8 @@
 == Documentation ==
 The DNF documentation is maintained as reStructuredText in the <code>doc/</code> directory of the source tree. You can build it yourself with <code>make doc</code> or read it online: 
 
-* [ http://akozumpl.github.com/dnf/ Documentation Index ]
-* [ http://akozumpl.github.com/dnf/command_ref.html Command Reference]
+* [ http://akozumpl.github.io/dnf/ Documentation Index ]
+* [ http://akozumpl.github.io/dnf/command_ref.html Command Reference]
 
 == Contact ==
 If you have suggestions that do not fall into the "bugs" category, find me at ales@redhat.com. I also hang out on the freenode's #yum channel as 'akozumpl'.
