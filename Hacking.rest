@@ -31,6 +31,8 @@ Keep the lines around 80 characters max. Splitting is strongly recommended if th
 
 Trailing whitespace is forbidden.
 
+Python module imports should be in an alphabetical order, with the section of ``from x import y`` imports (if any) preceding the section of ``import x`` imports (if any).
+
 Logging
 =======
 
