@@ -33,6 +33,8 @@ Trailing whitespace is forbidden.
 
 Python module imports should be in an alphabetical order, with the section of ``from x import y`` imports (if any) preceding the section of ``import x`` imports (if any).
 
+When both single quote (``'``) and double quotes (``"``) are practical when denoting a string literal, use single quote (``'``).
+
 Logging
 =======
 
