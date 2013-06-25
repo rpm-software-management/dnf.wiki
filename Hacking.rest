@@ -17,6 +17,7 @@ Use the following in commit messages::
     build: # new build or version
     tests: # only relevant for running the unit tests, doesn't change live code
     doc: # only relevant for the documentation, doesn't change live code
+    nomerge: # an experimental/debugging commit on a local branch, not to be merged upstream.
     RhBug:<number> # red hat bugzilla number this commit fixes
     Related: RhBug:<number> # related to this red hat bugzilla number, partial fix.
 
