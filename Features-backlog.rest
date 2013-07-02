@@ -13,4 +13,4 @@ In consideration
 
 #. **cronned makecache uses dbus connection to network manager** to determine if we are connected via phone, abort if so. [http://lists.fedoraproject.org/pipermail/devel/2013-March/180414.html Richard Hughes' description of how PK does this]
 
-# Use the comps parser in libsolv instead of libcomps for comps handling. Somebody needs to build the hawkey support first (and perhaps bring the libsolv parser up to speed), but it should give us performance and memory footprint improvement.
+#. Use **the comps parser in libsolv** instead of libcomps for comps handling. Somebody needs to build the hawkey support first (and perhaps bring the libsolv parser up to speed), but it should give us performance and memory footprint improvement.
