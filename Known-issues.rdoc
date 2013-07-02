@@ -1,0 +1,13 @@
+Bugzilla
+========
+
+Please report any issues you encounter to the Red Hat Bugzilla <https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora>, under the component 'DNF'.
+
+Known Issues
+============
+
+List of existing DNF bugs <https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&classification=Fedora&component=dnf&list_id=1496379&query_format=advanced>
+
+Design Flaws
+============
+* no shared-exclusive locking for certain resources <https://bugzilla.redhat.com/show_bug.cgi?id=980227>
