@@ -35,7 +35,11 @@ Trailing whitespace is forbidden.
 
 Python module imports should be in an alphabetical order, with the section of ``from x import y`` imports (if any) preceding the section of ``import x`` imports (if any).
 
+Alphabetical ordering applies in general: not only it makes it easier for one to decide where to put a new constant in a list of constants, it also causes two concurrent patches to put it in the same place so the eventual merge doesn't conflict (in theory anyway).
+
 When both single quote (``'``) and double quotes (``"``) are practical when denoting a string literal, use single quote (``'``).
+
+Try to avoid naming things by their type. E.g. if it's a topical branch in git don't call it ``my-dnf-project-branch``, as both 'dnf' and 'branch' are redundant in this context. Similarly, if it's a class doing some magic don't call it ``MagicClass``, simply ``Magic`` is fine.
 
 Logging
 =======
