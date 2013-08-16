@@ -15,6 +15,7 @@ Use the following in commit messages::
     move: # involves moved files
     remove: # removal of no longer used parts/files
     build: # new build or version
+    dep: # depends on a new pacakge/new version of a package
     tests: # only relevant for running the unit tests, doesn't change live code
     doc: # only relevant for the documentation, doesn't change live code
     nomerge: # an experimental/debugging commit on a local branch, not to be merged upstream.
