@@ -65,6 +65,20 @@ things like::
 and have DNF output the translation to the stdout and the original log message
 to the logfiles.
 
+It is a good practice not to explicitly perform any conversions or ``%``
+substitutions while calling the logging functions. E.g. instead of::
+
+    logger.debug('that thing %s did that %d times' % (str(obj1), int(obj2)))
+
+just do::
+
+    logger.debug('that thing %s did that %d times', obj1, obj2)
+
+The idea is that if the logger decides the message has a level too low to be
+logged the operations don't need to happen at all. In DNF everything is logged
+into the logfile though so this doesn't exactly apply but Pylint will report
+this still.
+
 If you realize that the output is something the user should see and it is not
 interesting from the logging perspective, just use ``print()`` (the function,
 not the statement, `see the note below print()'s documentation
