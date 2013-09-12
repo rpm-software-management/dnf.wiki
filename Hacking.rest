@@ -34,7 +34,7 @@ Keep the lines around 80 characters max. Splitting is strongly recommended if th
 
 Trailing whitespace is forbidden.
 
-Python module imports should be in an alphabetical order, near the top of the file, with the section of ``from x import y`` imports (if any) preceding the section of ``import x`` imports (if any). Do not import import more than one module per line.
+Python module imports should be in an alphabetical order, with the section of ``from x import y`` imports (if any) preceding the section of ``import x`` imports (if any).
 
 Alphabetical ordering applies in general: not only it makes it easier for one to decide where to put a new constant in a list of constants, it also causes two concurrent patches to put it in the same place so the eventual merge doesn't conflict (in theory anyway).
 
