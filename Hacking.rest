@@ -1,5 +1,6 @@
 Tags
 ====
+
 Use the following in-code::
 
     :deprecated # in docstring, the method will be removed
