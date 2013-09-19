@@ -92,6 +92,14 @@ verbose mode and so it is a natural way to decide how much to ``print()``.
 Review
 ======
 
-Make sure your commits are rebased against the top (or near top) of the branch you want to merge into. When the reviewer asks you to update some of your patches, amend the updates to the respective patches instead of creating new patches fixing your previous patches that are not yet in the upstream branch anyway.
+Make sure your commits are rebased against the top (or near top) of the branch
+you want to merge into. When the reviewer asks you to update some of your
+patches, amend the updates to the respective patches instead of creating new
+patches fixing your previous patches that are not yet in the upstream branch
+anyway.
 
-Also, common sense applies: make the commits fairly granular, if your change requires a change of something else (e.g. a fix or extension to an existing interface), put it in a separate commit. The commit message should be brief yet descriptive, mentioning the ticket it is related to/fixing. Try not to go over 80 characters line width.
+Also, common sense applies: make the commits fairly granular, if your change
+requires a change of something else (e.g. a fix or extension to an existing
+interface), put it in a separate commit. The commit message should be brief yet
+descriptive, mentioning the ticket it is related to/fixing. Try not to go over
+80 characters line width.
