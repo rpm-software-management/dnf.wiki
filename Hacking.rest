@@ -42,6 +42,8 @@ When both single quote (``'``) and double quotes (``"``) are practical when deno
 
 Try to avoid naming things by their type. E.g. if it's a topical branch in git don't call it ``my-dnf-project-branch``, as both 'dnf' and 'branch' are redundant in this context. Similarly, if it's a class doing some magic don't call it ``MagicClass``, simply ``Magic`` is fine.
 
+In classes, put classmethods, static methods and properties first. The instance methods go after that. If in doubt order things alphabetically.
+
 Logging
 =======
 
