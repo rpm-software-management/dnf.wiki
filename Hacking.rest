@@ -30,7 +30,7 @@ Adhere to PEP 008 <http://www.python.org/dev/peps/pep-0008/> and PEP 257 <http:/
 
 Test classes should be called ``TheThingTest`` where ``TheThing`` is the thing being tested.
 
-Keep the lines around 80 characters max. Splitting is strongly recommended if the line has 84 or more characters.
+Keep the lines around 80 characters max. Splitting is strongly recommended if the line has 82 or more characters.
 
 Trailing whitespace is forbidden.
 
