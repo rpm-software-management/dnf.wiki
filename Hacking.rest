@@ -44,6 +44,10 @@ Try to avoid naming things by their type. E.g. if it's a topical branch in git d
 
 In classes, put classmethods, static methods and properties first. The instance methods go after that. If in doubt order things alphabetically.
 
+We are currently trying to have DNF run under Python 2 and Python 3 at the same time. New code must work under both.
+
+Do not introduce any new star imports.
+
 Logging
 =======
 
