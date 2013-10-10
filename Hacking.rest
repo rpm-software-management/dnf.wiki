@@ -34,7 +34,7 @@ Keep the lines around 80 characters max. Splitting is strongly recommended if th
 
 Trailing whitespace is forbidden.
 
-Python module imports should be in an alphabetical order, near the top of the file, with the section of ``from x import y`` imports (if any) preceding the section of ``import x`` imports (if any). Do not import more than one module per line.
+Python module imports should be in an alphabetical order, near the top of the file, with the section of ``from x import y`` imports (if any) preceding the section of ``import x`` imports (if any). Do not import more than one module per line. Do not introduce any star imports.
 
 Alphabetical ordering applies in general: not only it makes it easier for one to decide where to put a new constant in a list of constants, it also causes two concurrent patches to put it in the same place so the eventual merge doesn't conflict (in theory anyway).
 
@@ -45,8 +45,6 @@ Try to avoid naming things by their type. E.g. if it's a topical branch in git d
 In classes, put classmethods, static methods and properties first. The instance methods go after that. If in doubt order things alphabetically.
 
 We are currently trying to have DNF run under Python 2 and Python 3 at the same time. New code must work under both.
-
-Do not introduce any new star imports.
 
 Logging
 =======
