@@ -8,7 +8,7 @@ s1 = u"foo" # isinstance(s1, unicode) in py2 and isinstance(s1, str) in py3
 s2 = b"\xff" # isinstance(s2, str) in py2 and isinstance(s2, bytes) in py3
 s3 = "bar" # isinstance(s3, str) in py2 and py3
 ```
-* bytes in doesn't support regular expressions, you need to convert it to unicode string
+* bytes doesn't support regular expressions, you need to convert it to unicode string
 * dict methods iter(items|keys|values) don't exist in Python 3, make your dict class a subclass of PycompDict or use items, keys or values methods.
 * for integer division use `//` otherwise you will get float number
 
