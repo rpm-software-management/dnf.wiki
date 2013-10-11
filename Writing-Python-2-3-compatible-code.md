@@ -30,3 +30,5 @@ type(o) is unicode -> from dnf.pycomp import unicode ... isinstance(o, unicode)
 range(i) -> list(range(i))
 xrange(i) -> from dnf.pycomp import xrange ... xrange(i)
 ```
+
+Please follow this guide and test your code with `nosetests-3.3 tests`
