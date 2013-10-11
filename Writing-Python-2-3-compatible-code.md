@@ -10,6 +10,7 @@ s3 = "bar" # isinstance(s3, str) in py2 and py3
 ```
 * bytes in doesn't support regular expressions, you need to convert it to unicode string
 * dict methods iter(items|keys|values) don't exist in Python 3, make your dict class a subclass of PycompDict or use items, keys or values methods.
+* for integer division use `//` otherwise you will get float number
 
 ### Syntax that works from 2.6
 prepend `from __future__ import absolute_import` to your file and use absolute imports
@@ -17,7 +18,7 @@ prepend `from __future__ import absolute_import` to your file and use absolute i
 it.next() -> next(it)
 except SomeError, e -> except SomeError as e
 raise Exception, 'err msg' -> raise Exception('err msg')
-numbers in oct base: 0700 -> 0o700
+0700 -> 0o700 # numbers in oct base
 print "s" -> from __future__ import print_function ... print("s")
 ```
 
