@@ -42,6 +42,8 @@ When both single quote (``'``) and double quotes (``"``) are practical when deno
 
 Try to avoid naming things by their type. E.g. if it's a topical branch in git don't call it ``my-dnf-project-branch``, as both 'dnf' and 'branch' are redundant in this context. Similarly, if it's a class doing some magic don't call it ``MagicClass``, simply ``Magic`` is fine.
 
+In similar vein, do not prefix names with the obvious. Names like <code>yumbase</code> or <code>YumBase</code> are not practical because they are longer, inconsistent and even wrong if the project changes. Python has reasonable namespacing facilities by itself.
+
 In classes, put classmethods, static methods and properties first. The instance methods go after that. If in doubt order things alphabetically.
 
 We are currently trying to have DNF run under Python 2 and Python 3 at the same time. New code must work under both.
