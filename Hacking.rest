@@ -100,6 +100,8 @@ Unit Testing
 
 The rules for unit tests are quite loose. Generally, try to make the unit tests run as quickly as possible, without redundant tests. Do not introduce new testing repositories if at all possible. Generally, mock out things that depend on or change the state of the system the test is running on (filesystem operations, rpmdb modification). If you have to write files out onto the system, make sure the test cleans up after itself. Also, don't make the test cases a mocking orgy: if the stack below can handle particular operation quickly and without side-effects to the host system then consider using it instead of a mock.
 
+When creating new mocks, please respect following terminology: stubs are easily-created objects pretending to be another objects, mocks are stubs recording calls on themselves and fakes are general term for all these objects (taken from the last paragraph in `wikipedia.org/wiki/Mock_object#Mocks.2C_fakes_and_stubs <http://en.wikipedia.org/w/index.php?title=Mock_object&oldid=578436579#Mocks.2C_fakes_and_stubs>`_).
+
 Review
 ======
 
