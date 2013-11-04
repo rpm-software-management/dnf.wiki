@@ -4,7 +4,7 @@ Tags
 Use the following in-code::
 
     :deprecated # in docstring, the method will be removed
-    :api # in comment or a docstring, the element (class, method) is a part of the public API
+    :api # within a comment or a docstring, the item (class, method) is a part of the public API
     :todo # this will need attention at some point
     :dead # dead code (dead branch, handler for an exception that
     is never raised), will need attention
