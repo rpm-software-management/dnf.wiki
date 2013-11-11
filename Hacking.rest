@@ -3,8 +3,8 @@ Tags
 
 Use the following in-code::
 
-    :deprecated <dnf version># in docstring, a deprecated code path. add version when the deprecation
-    was first introduced.
+    :deprecated <dnf version># in docstring, a deprecated code path. add the version when the
+    deprecation was first introduced.
     :api # within a comment or a docstring, the item (class, method) is a part of the public API
     :todo # this will need attention at some point
     :dead # dead code (dead branch, handler for an exception that
