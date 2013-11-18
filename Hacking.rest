@@ -47,7 +47,7 @@ In similar vein, do not prefix names with the obvious. Names like ``yumbase`` or
 
 In classes, put classmethods, static methods and properties first. The instance methods go after that. If in doubt order things alphabetically.
 
-We are currently trying to have DNF run under Python 2 and Python 3 at the same time. New code must work under both.
+The current DNF code runs under both Python 2 and Python 3, any new code must obey this limitation.
 
 Logging
 =======
