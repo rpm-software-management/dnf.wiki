@@ -48,7 +48,7 @@ Use the following in-code::
     :dead # dead code (dead branch, handler for an exception that
     is never raised), will need attention
 
-Use the following in the *title line* of commit messages::
+Use the following in the **title line** of commit messages::
 
     apichange: # changes the public API
     refactor: # refactoring job
