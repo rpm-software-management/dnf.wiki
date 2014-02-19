@@ -14,6 +14,8 @@ In the end we just want to deliver a solid, fully-fledged package manager and mo
 Coding Style
 ============
 
+Style-wise and design-wise we prefer maintainability and readability over simplicity/succinctness of the patch.
+
 Adhere to PEP 008 <http://www.python.org/dev/peps/pep-0008/> and PEP 257 <http://www.python.org/dev/peps/pep-0257/> as much as reasonable.
 
 Test classes should be called ``TheThingTest`` where ``TheThing`` is the thing being tested.
@@ -22,13 +24,13 @@ Keep the lines around 80 characters max. Splitting is strongly recommended if th
 
 Trailing whitespace is forbidden.
 
-Python module imports should be in an alphabetical order, near the top of the file. Avoid ``from x import y`` imports in cases where ``y`` is referenced less than five times in the source file. The section of ``from x import y`` imports, if any, precedes the section of ``import x`` imports in the source file, if any. Do not import more than one module per line. Do not introduce any star imports.
+Python module imports should be in an alphabetical order, near the top of the file. Avoid ``from x import y`` imports in cases where ``y`` is referenced less than five times in the source file (readability). The section of ``from x import y`` imports, if any, precedes the section of ``import x`` imports in the source file, if any. Do not import more than one module per line. Do not introduce any star imports.
 
 Alphabetical ordering applies in general: not only it makes it easier for one to decide where to put a new constant in a list of constants, it also causes two concurrent patches to put it in the same place so the eventual merge doesn't conflict (in theory anyway).
 
-When both single quote (``'``) and double quotes (``"``) are practical when denoting a string literal, use single quote (``'``).
+When both single quote (``'``) and double quotes (``"``) are practical when denoting a string literal, use single quote (``'``). This convention is not observed for docstrings where we use ``"""`` just like most Python projects.
 
-Try to avoid naming things by their type. E.g. if it's a topical branch in git don't call it ``my-dnf-project-branch``, as both 'dnf' and 'branch' are redundant in this context. Similarly, if it's a class doing some magic don't call it ``MagicClass``, simply ``Magic`` is fine.
+Try to avoid naming things by their type. E.g. if it's a topical branch in git don't call it ``my-dnf-project-branch``, as both 'dnf' and 'branch' are redundant in this context. Similarly, if it's a class doing some "magic" don't call it ``MagicClass``, simply ``Magic`` is fine.
 
 In similar vein, do not prefix names with the obvious. Names like ``yumbase`` or ``YumBase`` are not practical because they are longer, inconsistent and even wrong if the project changes. Python has reasonable namespacing facilities by itself.
 
