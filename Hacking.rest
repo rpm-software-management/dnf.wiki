@@ -22,7 +22,7 @@ Test classes should be called ``TheThingTest`` where ``TheThing`` is the thing b
 
 Keep the lines around 80 characters max. Splitting is strongly recommended if the line has 82 or more characters.
 
-Trailing whitespace is forbidden.
+Trailing whitespace is forbidden, so is commented out debug code or ``XXX`` and ``TODO`` comments. Either it needs to be fixed, then fix it before making a pull request, or such comments are just noise.
 
 Python module imports should be in an alphabetical order, near the top of the file. Avoid ``from x import y`` imports in cases where ``y`` is referenced less than five times in the source file (readability). The section of ``from x import y`` imports, if any, precedes the section of ``import x`` imports in the source file, if any. Do not import more than one module per line. Do not introduce any star imports.
 
