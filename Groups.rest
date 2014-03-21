@@ -1,0 +1,38 @@
+============================
+Groups as Objects Semantics
+============================
+
+This supposes an existence of (outside of rpmdb) persistent dict ``GD`` that contains installed group ids as keys and lists of packages considered part of the group as values. It is implied that one package can be mentioned as a part of several groups. Also there is another dictionary ``PD`` mapping installed packages to the reason why they're installed. The reasons are: 
+
+* user (for something installed via ``install pkg``)
+* dep (for something pulled in as a dependency)
+* group (installed as a part of the group, see below)
+
+Then:
+
+``group mark install G``:
+
+* ``GD[G] = [all packages of G]``
+
+``group install G``:
+
+* like ``mark install G``, and for the set of packages ``P`` in ``G`` that are not yet installed: 
+
+  * ``PD[P] = 'group'``
+  * physically installing the package and its dep
+
+``group mark remove G``:
+
+* remove key ``G`` from ``GD``
+
+``group erase G``:
+
+* find a set ``S`` of packages ``P`` such that ``P`` is in ``GD[G]`` and in no other ``GD[k]`` and ``PD[P] = 'group'``
+* uninstall packages in ``S``, remove each key ``P`` in ``S`` from ``PD``
+* remove key ``G`` from ``GD``
+
+``group upgrade G``
+
+* find a set ``S`` of packages ``P``from the current group ``G`` such that ``P`` is not in ``GD[G]`` and is not in ``PD``
+* physically install all packages in set ``S``, updating ``PD`` in the process.
+* update ``GD[G]`` with the current group ``G``
