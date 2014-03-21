@@ -2,6 +2,16 @@
 Groups as Objects Semantics
 ============================
 
+Goals
+=====
+
+* groups allow installing and removing large set of packages with simple commands
+* removing a group does not remove those packages from the system that were installed via explicit ``dnf install`` earlier.
+* upgrading an installed group allows to add/remove packages to the system as they are added to the group in distribution comps. (i.e. opens a way to *terminate a package*)
+
+Solution
+========
+
 This supposes an existence of (outside of rpmdb) persistent dict ``GD`` that contains installed group ids as keys and lists of packages considered part of the group as values. It is implied that one package can be mentioned as a part of several groups. Also there is another dictionary ``PD`` mapping installed packages to the reason why they're installed. The reasons are: 
 
 * user (for something installed via ``install pkg``)
