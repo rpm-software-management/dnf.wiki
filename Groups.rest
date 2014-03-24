@@ -43,7 +43,7 @@ Then:
 
 ``group upgrade G``
 
-* find a set ``S`` of packages ``P``from the current group ``G`` such that ``P`` is not in ``GD[G]`` and is not in ``PD``
+* find a set ``S`` of packages ``P`` from the current group ``G`` such that ``P`` is not in ``GD[G]`` and is not in ``PD``
 * physically install all packages in set ``S``, updating ``PD`` in the process.
 * update ``GD[G]`` with the current group ``G``
 
