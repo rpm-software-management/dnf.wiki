@@ -143,5 +143,5 @@ The following are changes improving the source quality that we would like to see
 * break out concrete commands from ``dnf.cli.commands`` to their own modules.
 * no unused imports
 * no Python source files over 1k LOC.
-* no Python methods over 40 LOC.
+* no Python methods over 40 LOC, unless they are purely decision-making (i.e. long list of if-elifs)
 * built-in commands should properly use ``cli.demands`` instead of class attributes.
