@@ -145,3 +145,4 @@ The following are changes improving the source quality that we would like to see
 * no Python source files over 1k LOC.
 * no Python methods over 40 LOC, unless they are purely decision-making (i.e. long list of if-elifs)
 * built-in commands should properly use ``cli.demands`` instead of class attributes.
+* no __del__ methods. If cleanup is vital, use a context manager.
