@@ -132,3 +132,15 @@ requires a change of something else (e.g. a fix or extension to an existing
 interface), put it in a separate commit. The commit message should be brief yet
 descriptive, mentioning the ticket it is related to/fixing. Try not to go over
 80 characters line width.
+
+Desirable Improvements
+=======================
+
+The following are changes improving the source quality that we would like to see the most and won't say no to. In no particular order and in different stages of completeness:
+
+* remove dependency of ``dnf.cli.Output`` on the whole ``dnf.cli.Base``
+* put ``tests/test*.py`` to the proper subdirectories.
+* break out concrete commands from ``dnf.cli.commands`` to their own modules.
+* no unused imports
+* no Python source files over 1k LOC.
+* built-in commands should properly use ``cli.demands`` instead of class attributes.
