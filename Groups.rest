@@ -7,7 +7,7 @@ Goals
 
 * groups allow installing and removing large set of packages with simple commands
 * removing a group does not remove those packages from the system that were installed via explicit ``dnf install`` earlier.
-* upgrading an installed group allows to add/remove packages to the system as they are added to the group in distribution comps. (i.e. opens a way to *terminate a package*)
+* upgrading an installed group allows to add/remove packages to the system as they are added to the group in distribution comps. (i.e. opens a way to *terminate a package*). if only certain type of packages was chosen to be installed with the group, doing an upgrade should not pour in packages of other types to the group.
 
 Solution
 ========
