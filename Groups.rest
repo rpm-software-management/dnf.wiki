@@ -51,5 +51,5 @@ Then:
 Properties of the approach
 ==========================
 
-* ``group install G; group upgrade G`` leaves the system in the original state.
+* ``group install G; group remove G`` leaves the system in the original state.
 * ``group install G; remove pkg_in_g; group upgrade G`` does not install ``pkg_in_g`` again.
