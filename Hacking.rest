@@ -46,9 +46,7 @@ Use the following in-code::
     :deprecated <dnf version># in docstring, a deprecated code path. add the version when the
     deprecation was first introduced.
     :api # within a comment or a docstring, the item (class, method) is a part of the public API
-    :todo # this will need attention at some point
-    :dead # dead code (dead branch, handler for an exception that
-    is never raised), will need attention
+    :binformat # value is used for file output (i.e. should not change between versions)
 
 Use the following in the **title line** of commit messages::
 
@@ -57,10 +55,8 @@ Use the following in the **title line** of commit messages::
     move: # involves moved files
     remove: # removal of no longer used parts/files
     build: # new build or version
-    dep: # depends on a new package/new version of a package
     tests: # only relevant for running the unit tests, doesn't change live code
     doc: # only relevant for the documentation, doesn't change live code
-    nomerge: # an experimental/debugging commit on a local branch, not to be merged upstream.
     RhBug:<number> # red hat bugzilla number this commit fixes
     Related: RhBug:<number> # related to this red hat bugzilla number, partial fix.
 
