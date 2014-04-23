@@ -53,3 +53,8 @@ Properties of the approach
 
 * ``group install G; group remove G`` leaves the system in the original state.
 * ``group install G; remove pkg_in_g; group upgrade G`` does not install ``pkg_in_g`` again.
+
+See also
+========
+
+* http://dnf.baseurl.org/2014/04/23/how-groups-are-handled-in-modern-day-dnf/
