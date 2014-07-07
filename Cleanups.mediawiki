@@ -1,9 +1,0 @@
-* dnf.Package should not need a reference to YumBase. Instead it should be as lightweight as possible.
-
-* do not use the python print statement for output. either use the print function from __future__ or, better, introduce a central printing function (<code>prdnf()</code>) used from everywhere.
-** why? to avoid doing things like [https://github.com/akozumpl/dnf/commit/413cffa074c2ce6d608ba24feb35f55521af562e 413cffa]
-** [https://bugzilla.redhat.com/show_bug.cgi?id=841152 broken readline was how all this started]
-** part of the solution is allowing slow transition towards having everything in Unicode on the inside.
-** any solution adopted should make it easy to transition to the Python3 <code>print()</code>.
-** should loggers use <code>prdnf()</code> too?
-** perhaps too much hassle. maybe it would be better to transition to python3 that takes care of many of those problems.
