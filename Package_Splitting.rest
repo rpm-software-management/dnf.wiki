@@ -7,12 +7,48 @@ Our options:
 The Yum Approach
 ----------------
 
-Equivalent to considering all packages obsoleting A to the new package and its subpackages.  We're reluctant to use that as 3rd party repos can easily mess it up.
+Equivalent to considering all packages obsoleting A to the new package and its subpackages.
 
+*Con:* 3rd party repos can easily mess it up.
 
-The ``Split:`` Tag
+The ``Splits:`` Tag
 ------------------
 
 Essentially the same as the Yum approach, perhaps with lower or no chance of *accidental* clash from a 3rd party repo.
 
+*Con:* needs a new tag.
 
+Verbose tags
+------------
+
+B has:
+
+  Obsoletes: A
+
+B-sub has:
+
+  Obsoletes: A
+  SplitFrom: B
+
+Nicely describes both the rename and the split. 
+
+*Con:* needs a new tag.
+
+Powerful spec language
+-------------------------
+
+B has::
+
+  Obsoletes: A
+
+B-sub has::
+
+  Supplements: installed(A) <= 1
+
+Note that a simple::
+
+  Supplements: B <= 1
+
+won't work as the user might only sync the updates after some time when there's already ``B-2`` available (an upgrade path we must support). Neither keeping the supplemented version at the same level as the latest ``B`` is acceptable because a user who deliberately removed ``B-2`` would get ``B-3`` installed on the next update.
+
+*Con:* powerful spec language.
