@@ -1,16 +1,8 @@
 [[ Known issues ]]
 
-[[ Features considered for dropping ]]
-
-[[ Features Backlog ]]
-
-[[ Cleanups ]]
-
-[[ Plugin API ]]
-
-[[ Roadmap ]]
-
 [[ Hacking|Hacking DNF ]] | [[ Writing Python 2 3 compatible code ]]
+
+[[ Future of RPM Packaging ]]
 
 == Documentation ==
 The DNF documentation is maintained as reStructuredText in the <code>doc/</code> directory of the source tree. You can build it yourself with <code>make doc</code> or read it online: 
