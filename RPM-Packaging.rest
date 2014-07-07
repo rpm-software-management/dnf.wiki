@@ -2,4 +2,4 @@ Future considerations:
 
 * `upgrade ranges <http://rpm.org/wiki/UpgradeRanges>`_
 * `dynamic dependencies <http://rpm.org/wiki/DynamicDependencies>`_
-* `package splitting <https://github.com/akozumpl/dnf/wiki/Package_Splitting>`_
+* `package splitting <https://github.com/akozumpl/dnf/wiki/Package-Splitting>`_
