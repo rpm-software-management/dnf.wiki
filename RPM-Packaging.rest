@@ -1,0 +1,4 @@
+Future considerations:
+
+* `upgrade ranges <http://rpm.org/wiki/UpgradeRanges>`_
+* `dynamic dependencies <http://rpm.org/wiki/DynamicDependencies>`_

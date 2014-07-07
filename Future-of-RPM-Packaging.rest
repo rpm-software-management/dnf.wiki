@@ -1,2 +1,0 @@
-
-* `upgrade ranges <http://rpm.org/wiki/UpgradeRanges>`_
