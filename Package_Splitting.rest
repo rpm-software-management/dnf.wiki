@@ -21,11 +21,11 @@ Essentially the same as the Yum approach, perhaps with lower or no chance of *ac
 Verbose tags
 ------------
 
-B has:
+B has::
 
   Obsoletes: A
 
-B-sub has:
+B-sub has::
 
   Obsoletes: A
   SplitFrom: B
