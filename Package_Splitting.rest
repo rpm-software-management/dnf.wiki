@@ -8,3 +8,11 @@ The Yum Approach
 ----------------
 
 Equivalent to considering all packages obsoleting A to the new package and its subpackages.  We're reluctant to use that as 3rd party repos can easily mess it up.
+
+
+The ``Split:`` Tag
+------------------
+
+Essentially the same as the Yum approach, perhaps with lower or no chance of *accidental* clash from a 3rd party repo.
+
+
