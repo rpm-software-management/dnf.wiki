@@ -13,6 +13,8 @@ Equivalent to considering all packages obsoleting A to the new package and its s
 
 *Con:* 3rd party repos can easily mess it up.
 
+*Con:* if a multilib package gets split, the following update always pulls in the other architecture even if it wasn't previously installed as obsoletes don't look at colours. Yum has a special handling for multilib packages in this scenario.
+
 The Yum Approach where all the replacing packages must come from the same repo
 ------------------------------------------------------------------------------
 
