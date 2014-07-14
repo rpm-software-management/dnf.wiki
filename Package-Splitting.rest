@@ -1,4 +1,6 @@
-The original `DNF bugzilla <https://bugzilla.redhat.com/show_bug.cgi?id=1107973>`_. `Yum's way <http://yum.baseurl.org/wiki/YumPackageUpdates#Packagesplit>`_.
+The original `DNF bugzilla <https://bugzilla.redhat.com/show_bug.cgi?id=1107973>`_.
+
+`Yum's way <http://yum.baseurl.org/wiki/YumPackageUpdates#Packagesplit>`_.
 
 For the sake of this page, let's have package ``A-1`` being renamed to ``B-1`` with a subpackage ``B-1-sub``
 
