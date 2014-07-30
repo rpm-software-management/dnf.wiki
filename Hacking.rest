@@ -64,27 +64,22 @@ Logging
 =======
 
 DNF uses simplified logging model from Yum. There are fewer logging levels,
-those from the standard ``logging`` module and only two custom ones:
-``SUBDEBUG`` and ``SUPERCRITICAL``. Use ``SUBDEBUG`` only for those messages
-that should not appear on the screen (unless ``-d 10`` is
-specified). ``SUPERCRITICAL`` is not to be used, it's meaning is only to define
-the level where the logging Handlers shouldn't let through anything.
+those from the standard ``logging`` module and three custom ones:
+``SUBDEBUG``, ``DDEBUG`` and ``SUPERCRITICAL``. ``SUPERCRITICAL`` is not to be used, it's meaning is only to define the level where the logging Handlers shouldn't let through anything. The table below summarizes the usage of different log levels:
 
-==========     ============================================== ============
-key            meaning                                        default
-==========     ============================================== ============
-arch           architecture of the machine                    autodetected
-basearch       the architecture family of the current "arch"  autodetected
-releasever     release name of the system distribution        ``None``
-==========     ============================================== ============
+============= ========= ============== =========
+level         terminal  with ``-v``    translate
+============= ========= ============== =========
+CRITICAL      stderr    stderr         yes
+ERROR         stderr    stderr         yes
+WARNING       stderr    stderr         yes
+INFO          stdout    stdout         yes
+DEBUG         n/a       stdout         no
+DDEBUG        n/a       with ``-d 10`` no
+SUBDEBUG      n/a       n/a            no
+============= ========= ============== =========
 
-
-By default ``INFO`` messages are printed to the stdout, and so are ``DEBUG``
-messages with ``-v``. ``ERROR`` and ``CRITICAL`` are output to stderr.
-
-Never mark the ``SUBDEBUG`` messages for localization, they are not meant to be
-shown to the regular user. ``INFO`` and above should be localized. In the future
-it should be possible to introduce a new gettext keyword that creates object
+In the future it should be possible to introduce a new gettext keyword that creates object
 with both the translation and the original string. This way we could write
 things like::
 
