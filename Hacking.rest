@@ -70,6 +70,15 @@ that should not appear on the screen (unless ``-d 10`` is
 specified). ``SUPERCRITICAL`` is not to be used, it's meaning is only to define
 the level where the logging Handlers shouldn't let through anything.
 
+==========     ============================================== ============
+key            meaning                                        default
+==========     ============================================== ============
+arch           architecture of the machine                    autodetected
+basearch       the architecture family of the current "arch"  autodetected
+releasever     release name of the system distribution        ``None``
+==========     ============================================== ============
+
+
 By default ``INFO`` messages are printed to the stdout, and so are ``DEBUG``
 messages with ``-v``. ``ERROR`` and ``CRITICAL`` are output to stderr.
 
