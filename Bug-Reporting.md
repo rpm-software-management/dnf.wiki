@@ -18,7 +18,7 @@ If an error messages occur during downloading of metadata of repositories or pac
 
 * "[metadata]" summary prefix
 * command line executed
-* arhive of `/var/cache/dnf` directory.
+* attach archive of `/var/cache/dnf` directory
 
 Depsolving problem
 ==================
@@ -27,8 +27,12 @@ When you think DNF pulled in more packages than it should or you see error after
 --> Starting dependency resolution
 --> Finished dependency resolution
 ```
-and you already have tried new switches [`--allowerasing`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=allowerasing#options) or [`--best`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=best#options) introduced in DNF,
+and you have already tried new switches [`--allowerasing`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=allowerasing#options) or [`--best`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=best#options) introduced in DNF,
 report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 * "[depsolve]" summary prefix
 * command line executed
-* attach debugdata (outputs in current directory while using `--debugsolver` switch within command line)
+* attach archive of `debugdata` (outputs in current directory while using `--debugsolver` switch within command line)
+
+Some of the depsolving problems are caused by different selection prioritization of provides than in yum. These cases should be resolved on package level by [adding weak dependencies](https://bugzilla.redhat.com/show_bug.cgi?id=1149160)
+
+Reporting dependency problems in more detail is on [dnf blog](dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
