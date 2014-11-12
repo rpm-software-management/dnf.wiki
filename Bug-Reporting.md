@@ -29,7 +29,7 @@ When you think DNF pulled in more packages than it should or you see error after
 ```
 and you have already tried new switches [`--allowerasing`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=allowerasing#options) or [`--best`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=best#options) introduced in DNF,
 report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
-* "[depsolve]" summary prefix
+* "**[depsolve]**" summary prefix
 * command line executed
 * attach archive of `debugdata` (outputs in current directory while using `--debugsolver` switch within command line)
 
