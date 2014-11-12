@@ -8,7 +8,7 @@ As there are no rules how to use weak dependencies now and DNF will be the refer
 * post link to custom COPR, so we can reproduce it easily
 * write "expected" result
 
-then RPM team decides how DNF should act, we will change it accordingly and document
+then RPM team decides how DNF should act, change it accordingly and document
 this case.
 
 Metadata download problem
