@@ -27,7 +27,7 @@ When you think DNF pulled in more packages than it should or you see error after
 --> Starting dependency resolution
 --> Finished dependency resolution
 ```
-and you already have tried new switches introduced in DNF [`--allowerasing`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=allowerasing#options) or [`--forcebest`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=forcebest#options),
+and you already have tried new switches [`--allowerasing`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=allowerasing#options) or [`--best`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=best#options) introduced in DNF,
 report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 * "[depsolve]" summary prefix
 * command line executed
