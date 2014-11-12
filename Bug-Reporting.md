@@ -1,7 +1,7 @@
 Weak dependencies
 =================
 
-As there are no rules how to use weak dependencies now and DNF will be the reference implementation of this, we need to know uncommon packagers use cases. If you found that DNF should have proceed the transaction other way, report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
+As there are no rules how to use [weak dependencies](http://rpm.org/wiki/PackagerDocs/Dependencies) now and DNF will be the reference implementation of this, we need to know uncommon packagers use cases. If you found that DNF should have proceed the transaction other way, report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 
 * "**[weak deps]**" summary prefix
 * command line executed
@@ -33,6 +33,8 @@ report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&componen
 * command line executed
 * attach archive of `debugdata` (outputs in current directory while using `--debugsolver` switch within command line)
 
-Some of the depsolving problems are caused by different selection prioritization of provides than in yum. These cases should be resolved on package level by [adding weak dependencies](https://bugzilla.redhat.com/show_bug.cgi?id=1149160)
+Some of the depsolving problems are caused by different selection prioritization of provides than in yum. These cases should be resolved on package level by [adding weak dependencies](https://bugzilla.redhat.com/show_bug.cgi?id=1149160).
+
+Note: these bugs will have default priority set to low as it's in 95% not a DNF bug and wastes only time of DNF developers. **I would encourage all community members to look at these bugs using `repoquery` and other useful tools to figure out which package to blame. Thanks.**
 
 Reporting dependency problems in more detail is on [dnf blog](http://dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
