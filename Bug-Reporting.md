@@ -3,7 +3,7 @@ Weak dependencies
 
 As there are no rules how to use weak dependencies now and DNF will be the reference implementation of this, we need to know uncommon packagers use cases. If you found that DNF should proceed the transaction other way, report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 
-* "[weak deps]" summary prefix
+* "**[weak deps]**" summary prefix
 * command line executed
 * post link to custom COPR, so we can reproduce it easily
 * write "expected" result
@@ -16,7 +16,7 @@ Metadata download problem
 
 If an error messages occur during downloading of metadata of repositories or packages, file a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 
-* "[metadata]" summary prefix
+* "**[metadata]**" summary prefix
 * command line executed
 * attach archive of `/var/cache/dnf` directory
 
@@ -35,4 +35,4 @@ report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&componen
 
 Some of the depsolving problems are caused by different selection prioritization of provides than in yum. These cases should be resolved on package level by [adding weak dependencies](https://bugzilla.redhat.com/show_bug.cgi?id=1149160)
 
-Reporting dependency problems in more detail is on [dnf blog](dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
+Reporting dependency problems in more detail is on [dnf blog](http://dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
