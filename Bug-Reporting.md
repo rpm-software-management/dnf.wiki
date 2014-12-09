@@ -1,4 +1,4 @@
-In this page is described the classification of common DNF bugs. By filling right the bug reports you not only save time of DNF developers but you could raise the priority of your report and eliminate wasteful delay of asking for additional problem description.
+In this page is described the classification of common DNF bugs, what information provide for each of  them and what to attach. By filling right the bug reports you not only save time of DNF developers but you could raise the priority of your issue and eliminate wasteful delay of asking for additional problem description from us.
 
 Weak dependencies
 =================
@@ -54,3 +54,6 @@ Some of the depsolving problems are caused by different selection prioritization
 Note: these bugs will have default priority set to low as it's in 95% not a DNF bug and wastes only time of DNF developers. **I would like to encourage all community members to look at these bugs using `repoquery` and other useful tools to figure out which package to blame. Thanks.**
 
 Reporting dependency problems in more detail is on [dnf blog](http://dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
+
+
+Thanks for properly filling bug reports so we can spend more time to fix your issues.
