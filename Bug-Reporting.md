@@ -56,4 +56,6 @@ Note: these bugs will have default priority set to low as it's in 95% not a DNF 
 Reporting dependency problems in more detail is on [dnf blog](http://dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
 
 
+***
+
 Thanks for properly filling bug reports so we can spend more time to fix your issues.
