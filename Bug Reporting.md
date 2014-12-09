@@ -61,4 +61,4 @@ Reporting dependency problems in more detail is on [dnf blog](http://dnf.baseurl
 
 ***
 
-Thanks for properly filling bug reports so we can spend more time to fix your issues.
+Thanks for properly filled bug reports so we can spend more time to fix your issues.
