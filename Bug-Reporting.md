@@ -1,5 +1,8 @@
 In this page is described the classification of common DNF bugs, what information provide for each of  them and what to attach. By filling right the bug reports you not only save time of DNF developers but you could raise the priority of your issue and eliminate wasteful delay of asking for additional problem description from us.
 
+***
+
+
 Weak dependencies
 =================
 
