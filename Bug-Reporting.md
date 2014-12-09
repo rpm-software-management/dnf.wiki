@@ -20,9 +20,9 @@ Are you a user who would like to have a desired functionality in DNF or DNF-PLUG
 * describe how it should works (if it's in yum or yum-utils, point it out)
 * provide a valid use case why you need it and what would be the benefit for the others
 
-API additions
+API proposals
 =============
-If you are a developer and you have found a function in DNF but not documented in API or you want to add new function, feel free to fill new [bug report](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
+If you are a developer and you have found a function in DNF code but not documented as API or you want to add a new function, feel free to fill new [bug report](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 * "**[api]**" summary prefix
 * describe your project and what you want to achieve by using DNF
 * describe the requested functions to be added into API
