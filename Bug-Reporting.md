@@ -18,7 +18,7 @@ this case.
 
 New feature request
 ===================
-Are you a user who would like to have a desired functionality in DNF or DNF-PLUGINS-CORE. File a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
+Are you a user who would like to have a desired functionality in DNF or DNF-PLUGINS-CORE? File a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 * "**[rfe]**" summary prefix
 * describe how it should works (if it's in yum or yum-utils, point it out)
 * provide a valid use case why you need it and what would be the benefit for the others
@@ -48,7 +48,7 @@ When you think DNF pulled in more packages than it should or you see error after
 ```
 and you have already tried new switches [`--allowerasing`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=allowerasing#options) or [`--best`](http://dnf.readthedocs.org/en/latest/command_ref.html?highlight=best#options) introduced in DNF,
 report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
-* "**[depsolve]**" summary prefix
+* "**[depsolv]**" summary prefix
 * command line executed
 * attach archive of `debugdata` (outputs in current directory while using `--debugsolver` switch within command line)
 
