@@ -3,7 +3,7 @@ In this page is described the classification of common DNF bugs, what informatio
 ***
 
 Connection problem
-=========================
+==================
 
 If DNF aborts during downloading of metadata of repositories or packages, file a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 
@@ -12,8 +12,8 @@ If DNF aborts during downloading of metadata of repositories or packages, file a
 * try again with the new metadata `<dnf command executed> --refresh` (alternatively `rm -fr /var/cache/dnf && <dnf command executed>`), see and tell us if it fixed your problem
 * post dnf package stack versions `rpm -q librepo dnf`
 
-Depsolving problem
-==================
+Dependency resolution problem
+=============================
 When you think DNF pulled in more packages than it should or you see error after these lines:
 ```
 --> Starting dependency resolution
