@@ -2,8 +2,8 @@ In this page is described the classification of common DNF bugs, what informatio
 
 ***
 
-Connection problem
-==================
+Connection issue
+================
 
 If DNF aborts during downloading of metadata of repositories or packages, file a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 
