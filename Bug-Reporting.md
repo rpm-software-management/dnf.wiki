@@ -12,6 +12,7 @@ As there are no rules how to use [weak dependencies](http://rpm.org/wiki/Package
 * command line executed
 * post link to custom COPR, so we can reproduce it easily
 * write "expected" result
+* post dnf package stack versions `rpm -q rpm libsolv hawkey dnf`
 
 then RPM team decides how DNF should act, change it accordingly and document
 this case.
@@ -33,11 +34,12 @@ If you are a developer and you have found a function in DNF code but not documen
 Metadata download problem
 =========================
 
-If an error messages occur during downloading of metadata of repositories or packages, file a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
+If DNF aborts during downloading of metadata of repositories or packages, file a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 
-* "**[metadata]**" summary prefix
-* command line executed
-* attach archive of `/var/cache/dnf` directory
+* "**[conn]**" summary prefix
+* attach stdout of `export LIBREPO_DEBUG=1 && <dnf command executed>`
+* try again with the new metadata `<dnf command executed> --refresh` and see if it fix your problem
+* post dnf package stack versions `rpm -q librepo dnf`
 
 Depsolving problem
 ==================
@@ -51,6 +53,7 @@ report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&componen
 * "**[depsolv]**" summary prefix
 * command line executed
 * attach archive of `debugdata` (outputs in current directory while using `--debugsolver` switch within command line)
+* post dnf package stack versions `rpm -q libsolv hawkey dnf`
 
 Some of the depsolving problems are caused by different selection prioritization of provides than in yum. These cases should be resolved on package level by [adding weak dependencies](https://bugzilla.redhat.com/show_bug.cgi?id=1149160).
 
