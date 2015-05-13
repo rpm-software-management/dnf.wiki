@@ -111,6 +111,13 @@ this way should always be translated.
 The ``base.conf.verbose`` attribute is ``True`` whenever DNF was run in the
 verbose mode and so it is a natural way to decide how much to ``print()``.
 
+Compatibility changes
+=====================
+
+When writing a code that depends on another piece of software, check whether the dependency is already present in the spec file. If not or if the version specified there is too low, change it immediately.
+
+Similarly when submitting a backwards incompatible API change, set the Version tag to ``(MAJOR+1).0.0`` and the Release tag to ``0.1.alpha`` plus the macros immediately (if not done already). At the same time, it's also needed to mark the previous interface as deprecated and bump (if not bumped already) the minor version of DNF in the branch of the latest stable release.
+
 Unit Testing
 ============
 
