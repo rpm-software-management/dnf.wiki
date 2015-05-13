@@ -31,7 +31,7 @@ If you are a developer and you have found a function in DNF code but not documen
 * describe your project and what you want to achieve by using DNF
 * describe the requested functions to be added into API
 
-Metadata download problem
+Connection problem
 =========================
 
 If DNF aborts during downloading of metadata of repositories or packages, file a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
