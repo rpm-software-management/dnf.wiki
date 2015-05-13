@@ -38,7 +38,7 @@ If DNF aborts during downloading of metadata of repositories or packages, file a
 
 * "**[conn]**" summary prefix
 * attach stdout of `export LIBREPO_DEBUG=1 && <dnf command executed>`
-* try again with the new metadata `<dnf command executed> --refresh` and see if it fix your problem
+* try again with the new metadata `<dnf command executed> --refresh` (alternatively `rm -fr /var/cache/dnf && <dnf command executed>`), see and tell us if it fix your problem
 * post dnf package stack versions `rpm -q librepo dnf`
 
 Depsolving problem
