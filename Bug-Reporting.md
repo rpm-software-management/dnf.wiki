@@ -2,34 +2,12 @@ In this page is described the classification of common DNF bugs, what informatio
 
 ***
 
-
-Weak dependencies
-=================
-
-As there are no rules how to use [weak dependencies](http://rpm.org/wiki/PackagerDocs/Dependencies) now and DNF will be the reference implementation of this, we need to know uncommon packagers use cases. If you found that DNF should have proceed the transaction other way, report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
-
-* "**[weak deps]**" summary prefix
-* command line executed
-* post link to custom COPR, so we can reproduce it easily
-* write "expected" result
-* post dnf package stack versions `rpm -q rpm libsolv hawkey dnf`
-
-then RPM team decides how DNF should act, change it accordingly and document
-this case.
-
 New feature request
 ===================
 Are you a user who would like to have a desired functionality in DNF or DNF-PLUGINS-CORE? File a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 * "**[rfe]**" summary prefix
 * describe how it should works (if it's in yum or yum-utils, point it out)
 * provide a valid use case why you need it and what would be the benefit for the others
-
-API proposals
-=============
-If you are a developer and you have found a function in DNF code but not documented as API or you want to add a new function, feel free to fill new [bug report](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
-* "**[api]**" summary prefix
-* describe your project and what you want to achieve by using DNF
-* describe the requested functions to be added into API
 
 Connection problem
 =========================
@@ -38,7 +16,7 @@ If DNF aborts during downloading of metadata of repositories or packages, file a
 
 * "**[conn]**" summary prefix
 * attach stdout of `export LIBREPO_DEBUG=1 && <dnf command executed>`
-* try again with the new metadata `<dnf command executed> --refresh` (alternatively `rm -fr /var/cache/dnf && <dnf command executed>`), see and tell us if it fix your problem
+* try again with the new metadata `<dnf command executed> --refresh` (alternatively `rm -fr /var/cache/dnf && <dnf command executed>`), see and tell us if it fixed your problem
 * post dnf package stack versions `rpm -q librepo dnf`
 
 Depsolving problem
@@ -61,7 +39,26 @@ Note: these bugs will have default priority set to low as it's in 95% not a DNF 
 
 Reporting dependency problems in more detail is on [dnf blog](http://dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
 
+API proposals
+=============
+If you are a developer and you have found a function in DNF code but not documented as API or you want to add a new function, feel free to fill new [bug report](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
+* "**[api]**" summary prefix
+* describe your project and what you want to achieve by using DNF
+* describe the requested functions to be added into API
 
+Weak dependencies
+=================
+
+As there are no rules how to use [weak dependencies](http://rpm.org/wiki/PackagerDocs/Dependencies) now and DNF will be the reference implementation of this, we need to know uncommon packagers use cases. If you found that DNF should have proceed the transaction other way, report a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
+
+* "**[weak deps]**" summary prefix
+* command line executed
+* post link to custom COPR, so we can reproduce it easily
+* write "expected" result
+* post dnf package stack versions `rpm -q rpm libsolv hawkey dnf`
+
+then RPM team decides how DNF should act, change it accordingly and document
+this case.
 ***
 
 Thanks for properly filled bug reports so we can spend more time to fix your issues.
