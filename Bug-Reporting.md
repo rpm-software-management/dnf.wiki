@@ -2,13 +2,6 @@ In this page is described the classification of common DNF bugs, what informatio
 
 ***
 
-New feature request
-===================
-Are you a user who would like to have a desired functionality in DNF or DNF-PLUGINS-CORE? File a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
-* "**[rfe]**" summary prefix
-* describe how it should works (if it's in yum or yum-utils, point it out)
-* provide a valid use case why you need it and what would be the benefit for the others
-
 Connection problem
 =========================
 
@@ -38,6 +31,13 @@ Some of the depsolving problems are caused by different selection prioritization
 Note: these bugs will have default priority set to low as it's in 95% not a DNF bug and wastes only time of DNF developers. **I would like to encourage all community members to look at these bugs using `repoquery` and other useful tools to figure out which package to blame. Thanks.**
 
 Reporting dependency problems in more detail is on [dnf blog](http://dnf.baseurl.org/2013/11/25/reporting-depsolving-bugs/).
+
+New feature request
+===================
+Are you a user who would like to have a desired functionality in DNF or DNF-PLUGINS-CORE? File a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
+* "**[rfe]**" summary prefix
+* describe how it should works (if it's in yum or yum-utils, point it out)
+* provide a valid use case why you need it and what would be the benefit for the others
 
 API proposals
 =============
