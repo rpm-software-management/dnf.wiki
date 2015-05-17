@@ -1,10 +1,10 @@
 ### sshort-term (F23 release)
 
-#### improving DNF developing & maintaining process
+##### improving DNF developing & maintaining process
 * Jenkins mock builds on PR and provide built RPM
 * log librepo debug data to easier separate reported connection issues
 
-#### next generation packaging features (weak deps full support)
+##### next generation packaging features (weak deps full support)
 * add weak dep filter tags (suggest, recommend, enhance, supplement) to hawkey.Query
 * add `--whatsuggests`, `--whatrecommends`, `--whatenhances`, `--whatsupplements` repoquery options
 * add `soft_deps=Bool` configuration oprtion
