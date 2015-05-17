@@ -7,7 +7,7 @@
 ##### next generation packaging features (weak deps full support)
 * add weak dep filter tags (suggest, recommend, enhance, supplement) to hawkey.Query
 * add `--whatsuggests`, `--whatrecommends`, `--whatenhances`, `--whatsupplements` repoquery options
-* add `soft_deps=Bool` configuration oprtion
+* add `soft_deps=Bool` configuration option
 
 ##### DNF missing features from yum
 * parallel metadata downloads (depends on librepo)
