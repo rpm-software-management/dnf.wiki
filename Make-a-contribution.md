@@ -42,7 +42,7 @@ Tasks:
 - [ ] fork repo [0] from github web API
 - [ ] make this option valid only with `--whatrequires`, `--conflicts`, `--obsoletes`, `--requires` option
 - [ ] recursively print indented formated relations from query
-- [ ] compare result of `dnf repoquery  --setopt=plugin_path=<path> --requires ...` and `repoquery --tree-requires ...`, etc.
+- [ ] compare result of `dnf repoquery --setopt=plugin_path=<path> --tree --requires ...` and `repoquery --tree-requires ...`, etc.
 - [ ] commit (add "... (RhBug:1186689)" to message), push to your forked repo and make pull request
 
 Reference:
