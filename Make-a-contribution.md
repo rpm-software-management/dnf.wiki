@@ -1,4 +1,4 @@
-There is a list of tasks with hints for contributor starters.
+This page provides list of tasks with hints for DNF contributor starters. If you want to become DNF contributor and have your name sign in authors file then choose the task, start hacking and create pull request.
 
 ***
 
