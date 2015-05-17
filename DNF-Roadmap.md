@@ -1,4 +1,4 @@
-### sshort-term (F23 release)
+### Short-term (F23 release)
 
 ##### improving DNF developing & maintaining process
 * Jenkins mock builds on PR and provide built RPM
@@ -18,7 +18,7 @@
 * port the rest of yum based tools / plugins
 
 
-### mid-term - long-term goal
+### Mid-term - long-term goal
 ##### Move core of DNF to C
 * redesign DNF (configuration loading, get rid of BaseCli, ...)
 * hawkey to libhif integration
