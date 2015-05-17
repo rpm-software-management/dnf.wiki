@@ -9,17 +9,17 @@
 * add `--whatsuggests`, `--whatrecommends`, `--whatenhances`, `--whatsupplements` repoquery options
 * add `soft_deps=Bool` configuration oprtion
 
-#### DNF missing features from yum
+##### DNF missing features from yum
 * parallel metadata downloads (depends on librepo)
 * print more descriptive dependency errors
 
-#### Adoption of DNF in Fedora infrastructure
+##### Adoption of DNF in Fedora infrastructure
 * cooperate with release engineers (pangi, ...)
 * port the rest of yum based tools / plugins
 
 
 ### mid-term - long-term goal
-#### Move core of DNF to C
+##### Move core of DNF to C
 * redesign DNF (configuration loading, get rid of BaseCli, ...)
 * hawkey to libhif integration
 * create python libhif bindings
