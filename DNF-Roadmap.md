@@ -14,7 +14,7 @@
 * print more descriptive dependency errors
 
 ##### Adoption of DNF in Fedora infrastructure
-* cooperate with release engineers (pangi, ...)
+* cooperate with release engineers (pungi, ...)
 * port the rest of yum based tools / plugins
 
 
