@@ -36,7 +36,6 @@ Reference:
 Requirements:
 - `yum install dnf repoquery`
 - cloned dnf-plugins-core (`git clone https://github.com/rpm-software-management/dnf-plugins-core`)
-- dnf --setopt=plugin_path=...
 - have github account
 
 Tasks:
