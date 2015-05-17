@@ -24,4 +24,4 @@
 * hawkey to libhif integration
 * create python libhif bindings
 * use libhif from DNF (Sack loading, RPM transaction)
-* log are transaction in libhif
+* log are transaction from libhif (Swdb)
