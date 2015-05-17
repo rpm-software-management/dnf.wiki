@@ -1,4 +1,4 @@
-### Short-term (F23 release)
+### Short-term goals (F23 release)
 
 ##### improving DNF developing & maintaining process
 * Jenkins mock builds on PR and provide built RPM
