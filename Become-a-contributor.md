@@ -89,3 +89,29 @@ Reference:
 
 ***
 
+### Implement `--srpm` dnf repoquery option [1]
+
+Requirements:
+- `yum install dnf repoquery`
+- cloned dnf-plugins-core (`git clone https://github.com/rpm-software-management/dnf-plugins-core`)
+- have github account
+
+found packages should be replaced with their source packages
+
+Tasks:
+- [ ] add option to option parser (action="store_true")
+- [ ] see the result of q (print(list(q)) and implement the transformation from packages to source packages (Package.source [2] and put it into query [3]) there [4]
+- [ ] see output of `repoquery --enablerepo=fedora-source pytalloc --source`, `repoquery --enablerepo=fedora-source pytalloc --requires` and `repoquery --srpm --enablerepo=fedora-source pytalloc --requires`
+- [ ] commit (add "... (RhBug:1186382)" to message)
+
+Reference:
+
+[1] http://linux.die.net/man/1/repoquery
+
+[2] http://dnf.readthedocs.org/en/latest/api_package.html
+
+[3] http://dnf.readthedocs.org/en/latest/api_queries.html#dnf.query.Query.filter
+
+[4] https://github.com/rpm-software-management/dnf-plugins-core/blob/25fb681c9f419a4a52415f8f9d1055e9d5721596/plugins/repoquery.py#L242
+
+[x] https://bugzilla.redhat.com/show_bug.cgi?id=1186382
