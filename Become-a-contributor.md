@@ -70,11 +70,13 @@ The option should have value in seconds wihin which range 0 .. <value> the dnf-a
 
 Tasks:
 - [ ] allow parsing `random_sleep` option in dnf-automatic [1]
+- [ ] add `randon_sleep = 0` option to `[commands]` section in etc/automatic.conf
+- [ ] add to tests/automatic/test_main.py check for `randon_sleep` option (self.assertEqua;)
 - [ ] execute random sleep before update execution
 - [ ] document the option in docs [2]
 - [ ] commit (add "... (RhBug:1213985)" to message)
-- [ ] build dnf (`tito rpm --test`)
-- [ ] `rpm -i <path_to_dnf> <path_to_dnf_automatic> <path_to_dnf-conf>`
+- [ ] build dnf (`tito build --rpm --test`)
+- [ ] `yum install <path_to_dnf> <path_to_dnf_automatic> <path_to_dnf-conf>`
 - [ ] if ok, push to your forked repo and make pull request
 
 Reference:
