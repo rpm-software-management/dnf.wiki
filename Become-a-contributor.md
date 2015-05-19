@@ -100,7 +100,8 @@ found packages should be replaced with their source packages
 
 Tasks:
 - [ ] add option to option parser (action="store_true")
-- [ ] see the result of q (print(list(q)) and implement the transformation from packages to source packages (Package.source [2] and put it into query [3]) there [4]
+- [ ] enable source repos when option is set [2]
+- [ ] see the result of q (print(list(q)) and implement the transformation from packages to source packages (Package.sourcerpm [3] and put it into query.filter(nevra=...) [4]) there [5]
 - [ ] see output of `repoquery --enablerepo=fedora-source pytalloc --source`, `repoquery --enablerepo=fedora-source pytalloc --requires` and `repoquery --srpm --enablerepo=fedora-source pytalloc --requires`
 - [ ] commit (add "... (RhBug:1186382)" to message)
 
@@ -108,10 +109,12 @@ Reference:
 
 [1] http://linux.die.net/man/1/repoquery
 
-[2] http://dnf.readthedocs.org/en/latest/api_package.html
+[2] https://github.com/rpm-software-management/dnf-plugins-core/blob/master/plugins/download.py#L88
 
-[3] http://dnf.readthedocs.org/en/latest/api_queries.html#dnf.query.Query.filter
+[3] http://dnf.readthedocs.org/en/latest/api_package.html
 
-[4] https://github.com/rpm-software-management/dnf-plugins-core/blob/25fb681c9f419a4a52415f8f9d1055e9d5721596/plugins/repoquery.py#L242
+[4] http://dnf.readthedocs.org/en/latest/api_queries.html#dnf.query.Query.filter
+
+[5] https://github.com/rpm-software-management/dnf-plugins-core/blob/25fb681c9f419a4a52415f8f9d1055e9d5721596/plugins/repoquery.py#L242
 
 [x] https://bugzilla.redhat.com/show_bug.cgi?id=1186382
