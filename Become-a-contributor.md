@@ -43,7 +43,7 @@ Tasks:
 - [ ] make this option valid only with `--whatrequires`, `--conflicts`, `--obsoletes`, `--requires` option
 - [ ] recursively print indented formated relations from query
 - [ ] compare result of `dnf repoquery --setopt=plugin_path=<path> --tree --requires ...` and `repoquery --tree-requires ...`, etc.
-- [ ] commit (add "... (RhBug:1186689)" to message), push to your forked repo and make pull request
+- [ ] commit (add "... (RhBug:1128425)" to message), push to your forked repo and make pull request
 
 Reference:
 
@@ -55,7 +55,7 @@ Reference:
 
 [3] http://dnf.readthedocs.org/en/latest/api_queries.html#dnf.query.Query.filter
 
-[x] https://bugzilla.redhat.com/show_bug.cgi?id=1186689
+[x] https://bugzilla.redhat.com/show_bug.cgi?id=1128425
 
 ***
 
