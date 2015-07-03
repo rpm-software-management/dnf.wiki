@@ -2,7 +2,7 @@ This page provides list of tasks with hints for DNF contributor starters. If you
 
 ***
 
-### Implement dnf repoquery `--alldeps` functionality from repoquery [1]
+### ~~Implement dnf repoquery `--alldeps` functionality from repoquery [1]~~ [done]
 
 Requirements:
 - `yum install dnf repoquery`
@@ -31,7 +31,7 @@ Reference:
 
 ***
 
-### Implement dnf repoquery `--tree` switch that takes no param (`--tree-*` functionality from repoquery [1])
+### ~~Implement dnf repoquery `--tree` switch that takes no param (`--tree-*` functionality from repoquery [1])~~ [done]
 
 Requirements:
 - `yum install dnf repoquery`
@@ -59,7 +59,7 @@ Reference:
 
 ***
 
-### Add `random_sleep` option to dnf-automatic
+### ~~Add `random_sleep` option to dnf-automatic~~ [done]
 
 Requirements:
 - `yum remove dnf && yum install python-hawkey python-librepo python-libcomps`
@@ -89,7 +89,7 @@ Reference:
 
 ***
 
-### Implement `--srpm` dnf repoquery option [1]
+### ~~Implement `--srpm` dnf repoquery option [1]~~ [done]
 
 Requirements:
 - `yum install dnf repoquery`
