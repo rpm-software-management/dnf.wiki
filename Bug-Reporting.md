@@ -8,7 +8,7 @@ Connection issue
 If DNF aborts during downloading of metadata of repositories or packages, file a [bug](https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=dnf) with:
 
 * "**[conn]**" summary prefix
-* attach stdout of `export LIBREPO_DEBUG=1 && <dnf command executed>`
+* attach dnf.librepo.log file which can be found in /var/log/ folder
 * try again with the new metadata `<dnf command executed> --refresh` (alternatively `rm -fr /var/cache/dnf && <dnf command executed>`), see and tell us if it fixed your problem
 * post dnf package stack versions `rpm -q librepo curl dnf`
 
