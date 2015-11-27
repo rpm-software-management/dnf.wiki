@@ -1,0 +1,2 @@
+# Intelligently guess fallback package names
+If `dnf install ffi-dev` does not find a package, dnf could also intelligently try to install `ffi-devel` and `libffi-dev`. There might be other "intelligent guesses" like this.
