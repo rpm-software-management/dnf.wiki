@@ -11,6 +11,7 @@ If DNF aborts during downloading of metadata of repositories or packages, file a
 * attach `dnf.librepo.log` file which can be found in `/var/log/` folder
 * try again with the new metadata `<dnf command executed> --refresh` (alternatively `rm -fr /var/cache/dnf && <dnf command executed>`), see and tell us if it fixed your problem
 * post dnf package stack versions `rpm -q librepo curl dnf`
+* optionally share the output of `./check_metalink --check-master` and `./check_metalink --check-mirrors`. (Clone check_metalink from [github](https://github.com/puiterwijk/check_metalink))
 
 Dependency resolution problem
 =============================
