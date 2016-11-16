@@ -111,6 +111,24 @@ this way should always be translated.
 The ``base.conf.verbose`` attribute is ``True`` whenever DNF was run in the
 verbose mode and so it is a natural way to decide how much to ``print()``.
 
+Translation
+===========
+
+It is good practice to provide additional information for translators directly above string like:
+```
+self.__run_message_dialog(
+       # TRANSLATORS: here is a comment
+       _("IBUS_ENGINE_NAME environment variable is not set."),
+       Gtk.MessageType.WARNING)
+```
+But if the information is not directly above the string, the information will be not passed to translators. Like in the bad example here:
+```
+  # TRANSLATORS: here is a comment
+  self.__run_message_dialog(
+             _("IBUS_ENGINE_NAME environment variable is not set."),
+             Gtk.MessageType.WARNING)
+```
+
 Compatibility changes
 =====================
 
