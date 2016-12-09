@@ -128,6 +128,32 @@ But if the information is not directly above the string, the information will be
              _("IBUS_ENGINE_NAME environment variable is not set."),
              Gtk.MessageType.WARNING)
 ```
+But take care that xgettext is called with the -c option!
+From the man-page of xgettext:
+```
+     -cTAG, --add-comments=TAG
+          place comment  blocks starting  with TAG  and preceding
+          keyword lines in output file
+
+     -c, --add-comments
+          place  all comment  blocks preceding  keyword lines  in
+          output file
+```
+To add the -c option, one may need to add that option to a Makevars file
+in the po directory, as it is done for example in ibus-typing-booster
+here:
+```
+https://github.com/mike-fabian/ibus-typing-booster/blob/master/po/Makevars#L11
+```
+In case of ibus-typing-booster, xgettext is called as follows
+when executing "make dist":
+```
+/usr/bin/xgettext --default-domain=ibus-typing-booster --directory=.. \
+  --add-comments=TRANSLATORS: -c --keyword=_ --keyword=N_ \
+  --files-from=./POTFILES.in \
+  --copyright-holder='Anish Patil <anish.developer@gmail.com>' \
+  --msgid-bugs-address="$msgid_bugs_address"
+```
 
 Compatibility changes
 =====================
