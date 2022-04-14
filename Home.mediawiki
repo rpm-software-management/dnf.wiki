@@ -1,3 +1,5 @@
+This page is outdated and not maintained
+
 [[ Known issues ]]
 
 [[ Hacking|Hacking DNF ]] | [[ Writing Python 2 3 compatible code ]]
